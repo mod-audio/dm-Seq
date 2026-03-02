@@ -16,7 +16,7 @@ The LV2 plugin doesn't have a GUI unless you run the plugin in MOD Desktop.
 
 ## MOD installation
 
-~~Install the plugin from the MOD Audio plugin store.~~
+Install the plugin from the MOD Audio plugin store.
 
 The latest MOD builds can also be found on the [releases page](https://github.com/davemollen/dm-Seq/releases).
 
