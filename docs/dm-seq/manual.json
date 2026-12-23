@@ -1,0 +1,35 @@
+{
+  "title": "dm-Seq",
+  "eyebrow": "DM Audio · Plugin manual",
+  "tagline": "A 16-step MIDI sequencer that grooves.",
+  "subtitle": "MIDI step sequencer for MOD Dwarf, MOD Duo X and MOD Duo",
+  "badges": [
+    "MIDI sequencer",
+    "16 steps",
+    "Host Sync · Free Running · Trigger",
+    "9 step orders"
+  ],
+  "edition": "User manual · December 2026 edition · DRAFT",
+  "version": "0.0",
+  "hero": "../../lv2/dm-Seq.lv2/modgui/screenshot-dm-seq.png",
+  "brand": "#211f24",
+  "brand2": "#121114",
+  "accent": "#0a8f8f",
+  "accentDark": "#0dbaba",
+  "colors": [
+    "#0dbaba",
+    "#2b6cb0",
+    "#9b5de5",
+    "#ff6667"
+  ],
+  "links": [
+    {
+      "label": "Forum thread",
+      "url": "https://forum.mod.audio/t/new-plugin-dm-seq/12724"
+    },
+    {
+      "label": "Source code",
+      "url": "https://github.com/davemollen/dm-Seq"
+    }
+  ]
+}
