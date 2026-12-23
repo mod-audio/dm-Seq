@@ -11,6 +11,7 @@
         modgui:javascript <modgui/javascript.js> ;
         modgui:brand "DM" ;
         modgui:label "Seq" ;
+        modgui:discussionURL <https://forum.mod.audio/t/new-plugin-dm-seq/12724> ;
         modgui:monitoredOutputs [ lv2:symbol "current_step" ] ;
         modgui:port [
             lv2:index 0;
