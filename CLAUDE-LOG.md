@@ -12,3 +12,4 @@
   Not online, not linked from the modgui yet.
 - Main store, still missing: port groups, factory presets, version (TTL has none: 0.0), `supported_platforms` in the
   project JSON, recipe on the fork, unit tests. João asks Dave about the plugin-side items.
+- 2026-12-23 later: transport from the MOD Wiki "Tutorial: Using Time Based Parameters" (João; page last edited 2020-03): Transport control at the bottom of the web GUI → PLAY; stopped by default; play/stop assignable to an actuator. "Nothing comes out" answer and a footswitch tip; that To check box removed.

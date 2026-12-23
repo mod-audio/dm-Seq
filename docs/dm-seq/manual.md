@@ -6,7 +6,7 @@ For dm-Seq 0.0 · December 2026 edition · DRAFT
 
 > [!NOTE] Draft for review
 > Written from Dave's code and TTL (`davemollen/dm-Seq` `680b9ca`, the store's pin), his posts in the forum thread
-> (#1, #17, #25, #34, #54, #61, #66, #77) and the panel. Nothing in it was tried on a unit yet. The "To check" boxes
+> (#1, #17, #25, #34, #54, #61, #66, #77), the panel and the MOD Wiki (transport). Nothing in it was tried on a unit yet. The "To check" boxes
 > mark what needs a unit, a listen or Dave's answer.
 
 ## 1. What dm-Seq does
@@ -210,6 +210,11 @@ several patterns and switch between them, from a MIDI controller too (Dave, post
 **One sequence, several instruments.** The **Channel** page sends each step on its own MIDI channel. Set each instrument
 to its channel and one sequence plays them all.
 
+**Start the transport with a footswitch.** In Host Sync, dm-Seq plays only while the transport plays. The transport's
+play/stop control can be assigned to any actuator, like a plugin control, so a footswitch can start and stop the
+sequence in time with the rest of the pedalboard. The tempo is set in the same Transport dialog, or comes from an
+external MIDI device or Ableton Link ([MOD Wiki: Using time based parameters](https://wiki.mod.audio/wiki/Tutorial:_Using_Time_Based_Parameters)).
+
 **Off keeps its place.** With the sequencer off (16), it stops its notes but keeps counting the steps in Host Sync and
 Free Running, so it comes back in time.
 
@@ -230,10 +235,8 @@ sends CC 123 (All Notes Off) from CV, such as *the infamous mindi*, can stand in
 Check, in this order: some **gates** are on (all are off when you add it); dm-Seq's **MIDI out** goes to the
 instrument's MIDI in; the instrument's audio reaches the outputs; the sequencer is **on** (16). On the Velocity page, a
 step at 0 is silent; on the Chance page, a step at 0 % never plays. In **Host Sync**, dm-Seq only plays while the
-pedalboard's transport is playing.
-
-> [!NOTE] To check
-> On a unit: how the transport is started on MOD (and whether it plays when a pedalboard loads), to write it here.
+pedalboard's transport is playing, and **the transport is stopped by default**: click the **Transport** control at
+the bottom of the web interface and press **PLAY** in the dialog that opens.
 
 ### It plays, but nothing happens when I press Trigger.
 

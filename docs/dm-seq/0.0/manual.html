@@ -298,7 +298,7 @@ details[open] summary::after { transform: rotate(45deg); }
 <section class="sheet intro" id="overview"><p><strong>A 16-step MIDI sequencer that grooves.</strong> A plugin by DM Audio.</p>
 <p>For dm-Seq 0.0 · December 2026 edition · DRAFT</p>
 <blockquote class="callout note"><p class="callout-title">Draft for review</p><p>Written from Dave's code and TTL (<code>davemollen/dm-Seq</code> <code>680b9ca</code>, the store's pin), his posts in the forum thread
-(#1, #17, #25, #34, #54, #61, #66, #77) and the panel. Nothing in it was tried on a unit yet. The "To check" boxes
+(#1, #17, #25, #34, #54, #61, #66, #77), the panel and the MOD Wiki (transport). Nothing in it was tried on a unit yet. The "To check" boxes
 mark what needs a unit, a listen or Dave's answer.</p>
 </blockquote>
 </section>
@@ -584,6 +584,10 @@ melody.</p>
 several patterns and switch between them, from a MIDI controller too (Dave, post #61).</p>
 <p><strong>One sequence, several instruments.</strong> The <strong>Channel</strong> page sends each step on its own MIDI channel. Set each instrument
 to its channel and one sequence plays them all.</p>
+<p><strong>Start the transport with a footswitch.</strong> In Host Sync, dm-Seq plays only while the transport plays. The transport's
+play/stop control can be assigned to any actuator, like a plugin control, so a footswitch can start and stop the
+sequence in time with the rest of the pedalboard. The tempo is set in the same Transport dialog, or comes from an
+external MIDI device or Ableton Link (<a href="https://wiki.mod.audio/wiki/Tutorial:_Using_Time_Based_Parameters">MOD Wiki: Using time based parameters</a>).</p>
 <p><strong>Off keeps its place.</strong> With the sequencer off (16), it stops its notes but keeps counting the steps in Host Sync and
 Free Running, so it comes back in time.</p>
 <blockquote class="callout note"><p class="callout-title">To check</p><p>"Off keeps its place": from the code (the steps advance whatever the on/off state), not tried on a unit.</p>
@@ -599,9 +603,8 @@ sends CC 123 (All Notes Off) from CV, such as <em>the infamous mindi</em>, can s
 <p>Check, in this order: some <strong>gates</strong> are on (all are off when you add it); dm-Seq's <strong>MIDI out</strong> goes to the
 instrument's MIDI in; the instrument's audio reaches the outputs; the sequencer is <strong>on</strong> (16). On the Velocity page, a
 step at 0 is silent; on the Chance page, a step at 0 % never plays. In <strong>Host Sync</strong>, dm-Seq only plays while the
-pedalboard's transport is playing.</p>
-<blockquote class="callout note"><p class="callout-title">To check</p><p>On a unit: how the transport is started on MOD (and whether it plays when a pedalboard loads), to write it here.</p>
-</blockquote>
+pedalboard's transport is playing, and <strong>the transport is stopped by default</strong>: click the <strong>Transport</strong> control at
+the bottom of the web interface and press <strong>PLAY</strong> in the dialog that opens.</p>
 </div></details><details><summary>It plays, but nothing happens when I press Trigger.</summary><div class="answer">
 <p>Trigger only works in Clock Mode <strong>Trigger</strong>. In the other modes it is greyed out.</p>
 </div></details><details><summary>Notes keep sounding.</summary><div class="answer">
